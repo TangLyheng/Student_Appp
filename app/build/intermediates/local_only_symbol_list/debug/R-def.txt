@@ -1,0 +1,30 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color black
+color dark_text
+color dialog_bg
+color gray
+color input_underline
+color light_gray
+color primary
+color primary_dark
+color white
+id btnAdd
+id btnDelete
+id btnUpdate
+id btnViewAll
+id etGrade
+id etId
+id etMarks
+id etName
+id etPenilai
+id etSubject
+id etSurname
+id toolbar
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+style Theme.StudentApp
